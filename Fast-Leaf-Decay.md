@@ -1,11 +1,11 @@
 ### Short info
-Last updated: 23.02.2022
-Version: 1.0.0
-Available from version: 0.0.1-SNAPSHOT
-Available for minecraft version: 1.13
+Last updated: `23.02.2022`  
+Version: `1.0.0`  
+Available from version: `0.0.1-SNAPSHOT`  
+Available for minecraft version: `1.13`-`1.18.1` (tested every major version)  
 
 ## Description
-Remember "Tree Capitator" Plugin/Datapack ? Tired of it "broken" mechanics? or just want leaves to decay and not destroy?  
+Remember "Tree Capitator" Plugin/Datapack? Tired of it "broken" mechanics? Or just want leaves to decay and not destroy?  
 This will help you. Here you have not only a simple "Fast Leaf Decay" functionality. You can also configure how you want it to behave.
 
 # Usage
