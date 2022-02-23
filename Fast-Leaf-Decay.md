@@ -10,13 +10,13 @@ This will help you. Here you have not only a simple "Fast Leaf Decay" functional
 
 # Usage
 ## Changing in config
-**Warning:**_Before changing something in config file, make sure your server is off. Otherwise, on reboot/reload, all your changes will be overwritten with server data._
+**Warning:**_Before changing something in config file, make sure your server is off. Otherwise, on reboot/reload, all your changes will be overwritten with server data._  
 If you want to change configuration from the config file, you are looking for those three lines in `config.yml`:
 * `hctp-fldecay-enabled` `[true/false]` - If true - 'Fast Leaf Decay' section will be enabled and working
 * `hctp-fldecay-delay` `[number]` - Default `1`. How much time (`seconds`) you want to wait before leaves start decaying (This not prevents the standard decay mechanic).
 * `hctp-fldecay-time` `[number]` - Default `7`. How much time (`seconds`) you want for leaves to decay.
 ## Changing by command
-To be able of changing this part of plugin from the server commands you must be an Server operator (OP)
+To be able of changing this part of plugin from the server commands you must be an Server operator (OP)  
 All the commands available in `/hctp fldecay` section:
 * `/hctp fldecay delayTime [<time>] [-temporary]` - Set delay time from when to start decaying. (`temporary` flag means that it will not be saved in config)
 * `/hctp fldecay decayTime [<time>] [-temporary]` - Set decay time which shows how much time leaves is decaying. (`temporary` flag means that it will not be saved in config) 
